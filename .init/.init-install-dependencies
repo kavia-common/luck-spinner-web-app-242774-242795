@@ -1,0 +1,4 @@
+{
+    "command": "npm install",
+    "working_directory": "/tmp/kavia/workspace/code-generation/luck-spinner-web-app-242774-242795/roulette_frontend"
+}
